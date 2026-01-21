@@ -1,0 +1,73 @@
+.trending-right-part {
+  display: flex;
+  flex-direction: column;
+  height: 80vh;
+  width: 150vh;
+
+  overflow-y: scroll;
+  background-color: #cbd5e1;
+}
+.trending-dark-right-part {
+  display: flex;
+  flex-direction: column;
+  height: 80vh;
+  width: 150vh;
+
+  background-color: #0f0f0f;
+  color: #ffffff;
+  overflow-y: scroll;
+}
+.trending-heading {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  background-color: #f9f9f9;
+  height: 15vh;
+  padding-left: 30px;
+}
+.trending-fire {
+  height: 8vh;
+  width: 8vh;
+  background-color: #e2e8f0;
+  border-radius: 40px;
+  text-align: center;
+}
+.fire-icon {
+  height: 5vh;
+  width: 3vh;
+  color: #ff0000;
+  padding-top: 15px;
+}
+.dark-trending-heading {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  background-color: #231f20;
+  height: 15vh;
+  padding-left: 30px;
+}
+.dark-trending-fire {
+  height: 8vh;
+  width: 8vh;
+  background-color: #000000;
+  border-radius: 40px;
+  text-align: center;
+}
+.fire-icon {
+  height: 5vh;
+  width: 3vh;
+  color: #ff0000;
+  padding-top: 15px;
+}
+.linkItem {
+  text-decoration: none;
+  color: #231f20;
+  font-weight: bold;
+}
+.darkthemelinkItem {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+}

@@ -1,0 +1,71 @@
+.video {
+  height: 10vh;
+  width: 15vh;
+}
+.videoitem-list-container {
+  margin: 20px;
+  height: 60vh;
+  width: 70vh;
+}
+.basic-videoitem-details-con {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+  height: 15vh;
+  width: 85vh;
+  margin-top: 5px;
+  font-family: Roboto;
+}
+.view-count-and-like-dislike-saved-vedios-con {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  color: #909090;
+}
+.video-props {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  height: 10vh;
+  width: 30vh;
+}
+.lc {
+  display: flex;
+  flex-direction: row;
+
+  align-items: center;
+  background-color: transparent;
+  border: 0px solid;
+}
+.vTitle {
+  color: #383838;
+  font-weight: bold;
+}
+.description {
+  color: #94a3b8;
+}
+.icon {
+  height: 3vh;
+  width: 3vh;
+  margin-right: 10px;
+}
+.liked-icon {
+  height: 3vh;
+  width: 3vh;
+  margin-right: 10px;
+  background-color: #2563eb;
+}
+.disliked-icon {
+  height: 3vh;
+  width: 3vh;
+  margin-right: 10px;
+  background-color: #2563eb;
+}
+.brightness-icon {
+  height: 5vh;
+  width: 3vh;
+  color: #ffffff;
+}

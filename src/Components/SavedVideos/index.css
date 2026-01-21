@@ -1,0 +1,12 @@
+.saved-videos-list-con {
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.savedVideoImg {
+  height: 30vh;
+
+  width: 50vh;
+  margin-right: 10px;
+}
